@@ -1584,7 +1584,7 @@ export default function App() {
         <footer className="mt-10 border-t border-white/10 pt-5 text-center text-xs text-slate-400">
           Developed by{' '}
           <a href="https://hetor.dev" className="font-semibold text-sky-300 hover:underline">
-            hetor.dev
+            Hetor
           </a>
         </footer>
       </div>
